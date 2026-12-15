@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبده عصام — مواقع وتطبيقات وأنظمة كاشير</title>
+<meta name="description" content="عبده عصام، مطوّر من طهطا بسوهاج: متاجر إلكترونية، تطبيقات أندرويد، أنظمة كاشير للمحلات، وفيديوهات إعلانية.">
+<meta name="theme-color" content="#0d0e10">
+<meta property="og:title" content="عبده عصام — مواقع وتطبيقات وأنظمة كاشير">
+<meta property="og:description" content="متاجر إلكترونية، تطبيقات أندرويد، أنظمة كاشير، وفيديوهات إعلانية. شغل بالعربي وسريع على النت الضعيف.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0e10'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23d6ad62' font-family='Tahoma'%3E%D8%B9%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0d0e10; --bg2:#14161a; --line:#252a30; --fg:#f0ece5; --muted:#a29c92;
+  --gold:#d6ad62; --gold-dim:#8d7136;
+  --w:1060px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Helvetica Neue",Arial,sans-serif;
+  font-size:17px; line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block}
+a{color:inherit; text-decoration:none}
+h1,h2,h3{line-height:1.35; margin:0; font-weight:700}
+p{margin:0}
+.wrap{width:100%; max-width:var(--w); margin:0 auto; padding:0 20px}
+.skip{position:absolute; inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:8px; top:8px; background:var(--gold); color:#111; padding:8px 12px; z-index:99}
+
+/* header */
+.top{position:sticky; top:0; z-index:20; background:rgba(13,14,16,.96); border-bottom:1px solid var(--line)}
+.top .wrap{display:flex; align-items:center; gap:16px; min-height:64px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:700}
+.brand .mark{width:34px; height:34px; border:1px solid var(--gold-dim); border-radius:8px; display:grid; place-items:center; color:var(--gold); font-size:19px; line-height:1}
+.brand small{display:block; font-weight:400; font-size:12px; color:var(--muted); line-height:1.3}
+.nav{display:none; gap:22px; margin-inline-start:auto; font-size:15px; color:var(--muted)}
+.nav a:hover{color:var(--fg)}
+.tools{margin-inline-start:auto; display:flex; align-items:center; gap:10px}
+.nav + .tools{margin-inline-start:0}
+.lang{background:transparent; border:1px solid var(--line); color:var(--fg); border-radius:8px; padding:7px 12px; font:inherit; font-size:14px; cursor:pointer; font-family:inherit}
+.lang:hover{border-color:var(--gold-dim); color:var(--gold)}
+.hbtn{display:none; background:var(--gold); color:#141008; border-radius:8px; padding:8px 16px; font-size:15px; font-weight:600}
+@media(min-width:760px){
+  .nav{display:flex}
+  .hbtn{display:inline-block}
+}
+
+/* hero */
+.hero{position:relative; padding:56px 0 48px; border-bottom:1px solid var(--line); overflow:hidden}
+.hero::before{content:""; position:absolute; inset-inline-end:-180px; top:-200px; width:520px; height:520px;
+  background:radial-gradient(circle,rgba(214,173,98,.13),rgba(214,173,98,0) 68%); pointer-events:none}
+.hero .wrap{position:relative; display:grid; gap:36px}
+.eyebrow{display:flex; align-items:center; gap:10px; color:var(--gold); font-size:14px; letter-spacing:.2px}
+.eyebrow::before{content:""; width:26px; height:1px; background:var(--gold)}
+h1{font-size:clamp(1.78rem,5.9vw,2.95rem); line-height:1.3; margin:14px 0 0; letter-spacing:-.2px; }
+.lead{color:var(--muted); margin-top:18px; max-width:56ch; font-size:clamp(1rem,2.4vw,1.12rem)}
+.cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
+.btn{display:inline-flex; align-items:center; gap:9px; border-radius:9px; padding:12px 22px; font-weight:600; font-size:16px; border:1px solid transparent}
+.btn.gold{background:var(--gold); color:#141008}
+.btn.gold:hover{background:#e0bc77}
+.btn.ghost{border-color:var(--line); color:var(--fg)}
+.btn.ghost:hover{border-color:var(--gold-dim); color:var(--gold)}
+.ic{width:18px; height:18px; flex:none; fill:currentColor}
+.now{border:1px solid var(--line); border-radius:12px; padding:20px; background:linear-gradient(180deg,#14161a,#101215); align-self:start}
+.now h2{font-size:13px; color:var(--muted); font-weight:400; margin-bottom:12px; letter-spacing:.3px}
+.now ul{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+.now li{display:flex; gap:10px; align-items:baseline; font-size:15px}
+.now li b{font-weight:600}
+.now li span{color:var(--muted); font-size:13px}
+.dot{width:6px; height:6px; border-radius:50%; background:#57c07a; flex:none; transform:translateY(-3px)}
+@media(min-width:820px){
+  .hero{padding:80px 0 70px}
+  .hero .wrap{grid-template-columns:1.6fr .85fr; gap:48px; align-items:center}
+}
+
+/* sections */
+section{padding:56px 0}
+section + section{border-top:1px solid var(--line)}
+.shead{display:flex; align-items:baseline; gap:14px; margin-bottom:8px}
+.snum{color:var(--gold); font-size:13px; letter-spacing:1px; font-variant-numeric:tabular-nums}
+h2.st{font-size:clamp(1.45rem,4.4vw,2rem)}
+.slead{color:var(--muted); margin:10px 0 32px; max-width:60ch}
+
+/* services */
+.grid4{display:grid; gap:14px}
+.srv{border:1px solid var(--line); border-radius:12px; padding:22px; background:var(--bg2)}
+.srv h3{font-size:17px; display:flex; gap:10px; align-items:center}
+.srv h3 em{font-style:normal; color:var(--gold); font-size:13px; font-weight:400; letter-spacing:1px}
+.srv p{color:var(--muted); font-size:15px; margin-top:10px}
+@media(min-width:640px){.grid4{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.grid4{grid-template-columns:repeat(4,1fr)}.srv{padding:20px 18px}}
+
+/* work */
+.work{display:grid; gap:22px}
+.card{border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--bg2); display:flex; flex-direction:column}
+.card .shot{position:relative; border-bottom:1px solid var(--line); background:#0a0b0d; aspect-ratio:16/9; overflow:hidden}
+.card .shot img{width:100%; height:100%; object-fit:cover; object-position:top center}
+.card .body{padding:22px; display:flex; flex-direction:column}
+.card .links{margin-top:auto; padding-top:18px}
+.card.more{background:linear-gradient(180deg,#171a1f,#111316)}
+.card.more h3{color:var(--gold)}
+.card h3{font-size:19px}
+.card .kind{color:var(--gold); font-size:12.5px; letter-spacing:.6px; margin-bottom:6px}
+.card p{color:var(--muted); font-size:15px; margin-top:10px}
+.tags{display:flex; flex-wrap:wrap; gap:7px; margin-top:16px}
+.tags span{font-size:12.5px; color:var(--muted); border:1px solid var(--line); border-radius:99px; padding:3px 11px}
+.links{display:flex; flex-wrap:wrap; gap:16px; margin-top:18px; font-size:14.5px}
+.links a{color:var(--gold); border-bottom:1px solid rgba(214,173,98,.35); padding-bottom:1px}
+.links a:hover{border-color:var(--gold)}
+.links .plain{color:var(--muted)}
+.sub{margin-top:14px; padding-top:14px; border-top:1px solid var(--line); display:grid; gap:9px; font-size:14px}
+.sub a{display:flex; justify-content:space-between; gap:10px; color:var(--fg)}
+.sub a:hover{color:var(--gold)}
+.sub a i{font-style:normal; color:var(--muted); font-size:12.5px}
+@media(min-width:860px){
+  .work{grid-template-columns:1fr 1fr}
+  .card.wide{grid-column:1 / -1; flex-direction:row}
+  .card.wide .shot{flex:1.15; aspect-ratio:auto; border-bottom:0; border-inline-end:1px solid var(--line)}
+  .card.wide .body{flex:1; padding:30px}
+}
+
+/* about */
+.about{display:grid; gap:26px}
+.about p{color:var(--muted); margin-bottom:14px; max-width:62ch}
+.about strong{color:var(--fg); font-weight:600}
+.spec{border:1px solid var(--line); border-radius:12px; padding:18px 20px; background:var(--bg2); margin-bottom:22px}
+.spec dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:10px 16px; font-size:14.5px}
+.spec dt{color:var(--muted); white-space:nowrap}
+.spec dd{margin:0; text-align:start}
+.spec dd.ltr{direction:ltr; unicode-bidi:plaintext}
+.stack{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.stack span{border:1px solid var(--line); border-radius:7px; padding:6px 12px; font-size:13.5px; color:var(--fg); background:#101216}
+@media(min-width:860px){.about{grid-template-columns:1.3fr .8fr; gap:44px}}
+
+/* why */
+.why{display:grid; gap:14px}
+.why div{border:1px solid var(--line); border-radius:12px; padding:20px 22px; background:var(--bg2)}
+.why h3{font-size:16.5px; display:flex; gap:10px; align-items:baseline}
+.why h3::before{content:"—"; color:var(--gold-dim)}
+.why p{color:var(--muted); font-size:15px; margin-top:8px}
+@media(min-width:700px){.why{grid-template-columns:1fr 1fr}}
+
+/* contact */
+.contact{display:grid; gap:26px}
+.ch{display:grid; gap:10px}
+.ch a,.ch .row{display:flex; align-items:center; gap:14px; border:1px solid var(--line); border-radius:11px; padding:15px 16px; background:var(--bg2)}
+.ch a:hover{border-color:var(--gold-dim)}
+.ch .t{font-size:12.5px; color:var(--muted); display:block; line-height:1.4}
+.ch .v{font-size:15.5px; direction:ltr; unicode-bidi:plaintext; text-align:start}
+.ch .v.ar{direction:rtl}
+form{display:grid; gap:12px; border:1px solid var(--line); border-radius:12px; padding:20px; background:var(--bg2)}
+label{font-size:13.5px; color:var(--muted); display:block; margin-bottom:6px}
+input,textarea{width:100%; background:#0b0d0f; border:1px solid var(--line); border-radius:8px; color:var(--fg); font:inherit; font-size:15px; padding:11px 12px}
+input:focus,textarea:focus{outline:none; border-color:var(--gold-dim)}
+textarea{min-height:110px; resize:vertical}
+form .btn{justify-content:center}
+.hint{font-size:12.5px; color:var(--muted)}
+.err{color:#e2876f; font-size:13px; display:none}
+.err.on{display:block}
+@media(min-width:860px){.contact{grid-template-columns:1fr 1.15fr; gap:34px}}
+
+/* footer */
+footer{border-top:1px solid var(--line); padding:30px 0 40px; color:var(--muted); font-size:14px}
+footer .wrap{display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center}
+footer a:hover{color:var(--gold)}
+
+/* english mode */
+html[lang="en"] body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+html[lang="en"] h1{font-size:clamp(1.9rem,6vw,3.2rem); letter-spacing:-.6px; line-height:1.18}
+:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">تخطى للمحتوى</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark">ع</span>
+      <span>
+        <span data-en="Abdo Essam">عبده عصام</span>
+        <small data-en="Web and app developer">مطوّر ويب وتطبيقات</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="menu">
+      <a href="#about" data-en="About">عني</a>
+      <a href="#services" data-en="Services">اللي بعمله</a>
+      <a href="#work" data-en="Work">أعمالي</a>
+      <a href="#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="tools">
+      <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+      <a class="hbtn" href="https://wa.me/201016311869" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-en="Tahta, Sohag · Open for new projects">طهطا، سوهاج · متاح لمشاريع جديدة</p>
+        <h1 data-en="I build websites and apps that work on a slow connection">بابني مواقع وتطبيقات<br>بتشتغل على النت الضعيف</h1>
+        <p class="lead" data-en="I am Abdo Essam. I build online stores, Android apps and cashier systems for shops, plus video ads. Everything in Arabic, and it reaches the customer fast even when the internet is slow.">أنا عبده عصام. ببني متاجر إلكترونية وتطبيقات أندرويد وأنظمة كاشير للمحلات، وبعمل فيديوهات إعلانية. الشغل كله بالعربي، وبيوصل للعميل بسرعة حتى لو النت ضعيف.</p>
+        <div class="cta">
+          <a class="btn gold" href="https://wa.me/201016311869" target="_blank" rel="noopener">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 1.5.6 2.1.7 2.9.6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>
+            <span data-en="Message me on WhatsApp">كلمني على واتساب</span>
+          </a>
+          <a class="btn ghost" href="#work" data-en="See my work">شوف شغلي</a>
+        </div>
+      </div>
+      <aside class="now">
+        <h2 data-en="Running right now">شغال دلوقتي</h2>
+        <ul>
+          <li><span class="dot"></span><span><b>7 Store</b><br><span data-en="Game top-up store, site and Android app">متجر شحن ألعاب، موقع وتطبيق أندرويد</span></span></li>
+          <li><span class="dot"></span><span><b>7 Save</b><br><span data-en="Video and audio downloader">تحميل فيديوهات وأغاني</span></span></li>
+          <li><span class="dot"></span><span><b data-en="Kora El2tat">كورة القطط</b><br><span data-en="Daily shorts channel on YouTube">قناة شورتس يومية على يوتيوب</span></span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="shead"><span class="snum">01</span><h2 class="st" data-en="About me">عني</h2></div>
+      <div class="about">
+        <div>
+          <p data-en="I am from Tahta in Sohag, a student at Sohag University, and I work on the web and on Android alongside my studies.">أنا من طهطا في سوهاج، طالب في جامعة سوهاج، واشتغل على الويب والأندرويد جنب الدراسة.</p>
+          <p data-en="I started with a game top-up store (7 Store): I built it, ran it and kept improving it until it had a full dashboard, customer wallets, order alerts and an Android app. After it came 7 Save, three cashier systems for shops, and video ads for clients.">بدأت بمتجر شحن ألعاب (7 Store): بنيته وشغّلته لوحدي وفضلت أطوّر فيه لحد ما بقى فيه لوحة تحكم كاملة، محافظ للعملاء، إشعارات طلبات، وتطبيق أندرويد. وبعده 7 Save، و٣ أنظمة كاشير للمحلات، وفيديوهات إعلانية لعملاء.</p>
+          <p data-en="I work in Egyptian Arabic with whoever I am building for, and I care about the thing that actually matters: the customer finds what he wants, orders from his phone in a minute, and the shop owner follows his orders from his own phone.">بتكلم مع اللي بشتغل معاه بالمصري، وبيهمني الحاجة اللي بتفرق فعلاً: العميل يلاقي اللي عايزه ويطلب من موبايله في دقيقة، وصاحب المحل يتابع طلباته من تليفونه.</p>
+        </div>
+        <div>
+          <div class="spec">
+            <dl>
+              <dt data-en="Name">الاسم</dt><dd data-en="Abdo Essam">عبده عصام</dd>
+              <dt data-en="Based in">المكان</dt><dd data-en="Tahta, Sohag">طهطا، سوهاج</dd>
+              <dt data-en="Work">الشغل</dt><dd data-en="Web · Android · Cashier · Video">ويب · أندرويد · كاشير · فيديو</dd>
+              <dt data-en="Contact">التواصل</dt><dd class="ltr">+20 101 631 1869</dd>
+            </dl>
+          </div>
+          <h3 style="font-size:13px;color:var(--muted);font-weight:400;margin-bottom:10px" data-en="What I work with">بشتغل بإيه</h3>
+          <div class="stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>GitHub Pages</span><span data-en="Android APK">أندرويد APK</span><span data-en="Video editing">مونتاج فيديو</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="shead"><span class="snum">02</span><h2 class="st" data-en="What I do">اللي بعمله</h2></div>
+      <p class="slead" data-en="Four things, and I do each one end to end: from the idea and the design to putting it live and following up.">أربع حاجات، وبعمل كل واحدة من أولها لآخرها: من الفكرة والتصميم لحد ما تنزل وتشتغل ويتابع معاك.</p>
+      <div class="grid4">
+        <div class="srv">
+          <h3><em>01</em><span data-en="Online stores">متاجر ومواقع</span></h3>
+          <p data-en="A full store: Arabic and English, product pages, customer accounts, wallet, manual payment by Vodafone Cash or InstaPay, and an admin dashboard to manage orders.">متجر كامل: عربي وإنجليزي، صفحات للمنتجات، حسابات ومحافظ للعملاء، دفع بفودافون كاش أو إنستاباي، ولوحة تحكم تدير منها الطلبات.</p>
+        </div>
+        <div class="srv">
+          <h3><em>02</em><span data-en="Android apps">تطبيقات أندرويد</span></h3>
+          <p data-en="An APK that installs straight from your site, sends notifications in the background, and loads the live site so any update reaches users without a new build.">تطبيق APK بيتحمّل من موقعك على طول، إشعارات شغالة في الخلفية، وبيجيب الموقع الحالي عشان أي تحديث يوصل للناس من غير نسخة جديدة.</p>
+        </div>
+        <div class="srv">
+          <h3><em>03</em><span data-en="Cashier systems">أنظمة كاشير</span></h3>
+          <p data-en="A cashier for shops: selling and buying, barcode scanning, receipt printing, and sync between the phone and the computer by QR code.">كاشير للمحلات: بيع وشراء، قراءة باركود، طباعة فاتورة، ومزامنة بين الموبايل والكمبيوتر بكود QR.</p>
+        </div>
+        <div class="srv">
+          <h3><em>04</em><span data-en="Video and ads">فيديو وإعلانات</span></h3>
+          <p data-en="Ad videos with an Egyptian voice, editing, and short daily videos for a channel or a page.">فيديوهات إعلانية بصوت مصري، مونتاج، وشورتس يومية لقناة أو صفحة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="shead"><span class="snum">03</span><h2 class="st" data-en="Real work">أعمالي</h2></div>
+      <p class="slead" data-en="These are live projects, not pictures. Every link opens the real thing.">دي مشاريع شغالة فعلاً، مش صور. كل لينك بيفتح الحاجة نفسها.</p>
+
+      <div class="work">
+        <article class="card wide">
+          <div class="shot"><img src="7store.webp" alt="7 Store" width="1000" height="594" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="kind" data-en="STORE · SITE + ANDROID">متجر · موقع + تطبيق</div>
+            <h3>7 Store</h3>
+            <p data-en="A game top-up store: 18 games topped up by player ID, packages and prices, customer wallet, manual payment by Vodafone Cash and InstaPay, and an admin dashboard with order alerts on Telegram. Prices and packages sync from the official sources every day, and customers can download the Android app from the site.">متجر شحن ألعاب: ١٨ لعبة بالشحن بالآي دي، باقات وأسعار، محفظة للعملاء، دفع يدوي بفودافون كاش وإنستاباي، ولوحة تحكم بإشعارات طلبات على تليجرام. الأسعار والباقات بتتحدّث من المصادر الرسمية كل يوم، والعميل بيحمّل تطبيق الأندرويد من الموقع.</p>
+            <div class="tags"><span data-en="Web">ويب</span><span data-en="Android">أندرويد</span><span>Supabase</span><span data-en="Admin dashboard">لوحة تحكم</span></div>
+            <div class="links">
+              <a href="https://7store.dpdns.org" target="_blank" rel="noopener" data-en="Open the store">افتح المتجر</a>
+              <span class="plain">7store.dpdns.org</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card wide">
+          <div class="shot"><img src="save7.webp" alt="7 Save" width="1000" height="594" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="kind" data-en="WEB APP · DOWNLOADER">تطبيق ويب · تحميل</div>
+            <h3>7 Save</h3>
+            <p data-en="Paste a link from TikTok, YouTube, Instagram, Facebook or X and get the video without a watermark, or the audio as MP3. It also has a library of folders on the device, a speed player, and tools that turn images into a PDF. Works in the browser and installs as an app.">الصق لينك من تيك توك أو يوتيوب أو إنستجرام أو فيسبوك أو إكس وتنزّل الفيديو من غير علامة مائية، أو الصوت MP3. فيه كمان مكتبة ومجلدات على الجهاز، مشغّل بسرعة، وأدوات بتحوّل الصور PDF. بيشتغل من المتصفح وبيتثبت كتطبيق.</p>
+            <div class="tags"><span data-en="Web app">تطبيق ويب</span><span>PWA</span><span data-en="No accounts">بدون حسابات</span></div>
+            <div class="links">
+              <a href="https://save7.onrender.com" target="_blank" rel="noopener" data-en="Open the app">افتح التطبيق</a>
+              <span class="plain">save7.onrender.com</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="kind" data-en="SYSTEM · 3 VARIANTS">نظام · ٣ نسخ</div>
+            <h3 data-en="Cashier systems for shops">أنظمة كاشير للمحلات</h3>
+            <p data-en="Three cashier systems built for three kinds of shops: a phone shop with maintenance and trade-in, a sanitary-ware shop by piece and by metre, and a clothes shop. Each one sells and buys, scans barcodes, prints a receipt on a Bluetooth printer, works offline, and syncs the phone with the computer by QR code.">٣ أنظمة كاشير لثلاث أنواع محلات: محل تليفونات فيه صيانة واستبدال، محل أدوات صحية بالقطعة والمتر، ومحل هدوم. كل نسخة فيها بيع وشراء، قراءة باركود، طباعة فاتورة على طابعة بلوتوث، شغل أوفلاين، ومزامنة بين الموبايل والكمبيوتر بكود QR.</p>
+            <div class="tags"><span data-en="Offline">أوفلاين</span><span data-en="Windows + Android">ويندوز + أندرويد</span><span data-en="Barcode">باركود</span></div>
+            <div class="sub">
+              <a href="https://github.com/7store-eg/mobile-pos-desktop" target="_blank" rel="noopener"><span data-en="Phone shop (computer version)">محل تليفونات (نسخة الكمبيوتر)</span><i>github</i></a>
+              <a href="https://github.com/7store-eg/home-pos" target="_blank" rel="noopener"><span data-en="Sanitary-ware shop">محل أدوات صحية</span><i>github</i></a>
+              <a href="https://github.com/7store-eg/clothes-pos" target="_blank" rel="noopener"><span data-en="Clothes shop">محل هدوم</span><i>github</i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="kind" data-en="VIDEO · CLIENT WORK">فيديو · شغل عميل</div>
+            <h3 data-en="Ad video for El Nesr El Dahabi">فيديو إعلاني للنسر الذهبي</h3>
+            <p data-en="A 50 second ad for a plumbing company: real footage of the team, an Egyptian voice-over, and the closing banner with the number. Delivered to the client as a finished video.">إعلان ٥٠ ثانية لشركة سباكة: مشاهد حقيقية للفريق، تعليق صوتي مصري، ولقطة أخيرة بشعار الشركة ورقم التليفون. اتسلم للعميل فيديو جاهز للنشر.</p>
+            <div class="tags"><span data-en="Editing">مونتاج</span><span data-en="Voice-over">صوت</span><span data-en="50 seconds">٥٠ ثانية</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="kind" data-en="CHANNEL · YOUTUBE">قناة · يوتيوب</div>
+            <h3>كورة القطط</h3>
+            <p data-en="A YouTube shorts channel I run: short daily videos made with AI motion, from the idea and the script to the edit and the upload.">قناة شورتس على يوتيوب بشغّلها: فيديوهات قصيرة يومية بحركة حقيقية، من الفكرة والسكريبت لحد المونتاج والرفع.</p>
+            <div class="tags"><span data-en="Shorts">شورتس</span><span data-en="Daily">يومي</span><span data-en="AI video">فيديو AI</span></div>
+            <div class="links">
+              <a href="https://www.youtube.com/@kora_el2tat" target="_blank" rel="noopener" data-en="Open the channel">افتح القناة</a>
+              <span class="plain">@kora_el2tat</span>
+            </div>
+          </div>
+        </article>
+        <article class="card more">
+          <div class="body">
+            <div class="kind" data-en="NEXT">الجاي</div>
+            <h3 data-en="Your project can be here">مشروعك يبقى هنا</h3>
+            <p data-en="A store, an app for your shop, or a video for your page. Tell me what you need and we start with the first version.">متجر، أو تطبيق لمحلك، أو فيديو لصفحتك. قولي محتاج إيه ونبدأ بأول نسخة.</p>
+            <div class="links">
+              <a href="https://wa.me/201016311869" target="_blank" rel="noopener" data-en="Start on WhatsApp">ابدأ على واتساب</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="shead"><span class="snum">04</span><h2 class="st" data-en="Why work with me">ليه تشتغل معايا</h2></div>
+      <p class="slead" data-en="No talk about years of experience. This is how the work actually goes.">مش هقولك سنين خبرة. دي طريقة الشغل نفسها.</p>
+      <div class="why">
+        <div>
+          <h3 data-en="We talk in Arabic">بنتكلم بالمصري</h3>
+          <p data-en="You explain your work in your own words, and I translate that into a site or an app. No forms to fill and no technical words you have to learn.">بتشرح شغلك بكلامك، وأنا بترجمه لموقع أو تطبيق. مفيش استمارات تملأها ولا كلام تقني لازم تتعلمه.</p>
+        </div>
+        <div>
+          <h3 data-en="Light and fast on a weak connection">خفيف وسريع على النت الضعيف</h3>
+          <p data-en="My own store opens on a weak phone connection because that is what most customers have. Small pages, no heavy files, no waiting.">متجري بيفتح على نت ضعيف لأن ده اللي معظم العملاء معاهم. صفحات صغيرة، مفيش ملفات تقيلة، ومفيش انتظار.</p>
+        </div>
+        <div>
+          <h3 data-en="You see it before it is finished">بتشوف الشغل قبل ما يخلص</h3>
+          <p data-en="We go step by step: the first version goes live on a link you can open, you try it on your phone, and we change what needs changing.">بنمشي خطوة خطوة: أول نسخة بتنزل على لينك تفتحه، بتجربها من موبايلك، وبنعدل اللي محتاج تعديل.</p>
+        </div>
+        <div>
+          <h3 data-en="Cost kept low">التكلفة على أد إيدك</h3>
+          <p data-en="I host on free services wherever it is enough, so you do not pay a monthly bill for a small project. When it grows, we move it.">بستخدم استضافة وخدمات مجانية على قد ما تكفي، عشان ما تدفعش فلوس كل شهر على مشروع صغير. ولما يكبر بننقله.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="shead"><span class="snum">05</span><h2 class="st" data-en="Contact">تواصل</h2></div>
+      <p class="slead" data-en="Tell me what you need and I will reply. WhatsApp is the fastest way to reach me.">قولي محتاج إيه وأنا برد عليك. الواتساب أسرع طريقة توصلني.</p>
+      <div class="contact">
+        <div class="ch">
+          <a href="https://wa.me/201016311869" target="_blank" rel="noopener">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 1.5.6 2.1.7 2.9.6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>
+            <span><span class="t" data-en="WhatsApp">واتساب</span><span class="v">+20 101 631 1869</span></span>
+          </a>
+          <a href="tel:+201016311869">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2Z"/></svg>
+            <span><span class="t" data-en="Phone">تليفون</span><span class="v">+20 101 631 1869</span></span>
+          </a>
+          <a href="mailto:es12233566@gmail.com">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 8 8-5H4l8 5Zm0 2.4L4 10v7h16v-7l-8 5.4Z"/></svg>
+            <span><span class="t" data-en="Email">إيميل</span><span class="v">es12233566@gmail.com</span></span>
+          </a>
+          <div class="row">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>
+            <span><span class="t" data-en="Location">المكان</span><span class="v ar" data-en="Tahta, Sohag, Egypt">طهطا، سوهاج، مصر</span></span>
+          </div>
+        </div>
+
+        <form id="f" novalidate>
+          <div>
+            <label for="n" data-en="Your name">اسمك</label>
+            <input id="n" name="name" type="text" autocomplete="name" placeholder="اكتب اسمك" required data-en-ph="Your name">
+          </div>
+          <div>
+            <label for="c" data-en="Phone or email">تليفونك أو إيميلك</label>
+            <input id="c" name="contact" type="text" autocomplete="tel" placeholder="01xxxxxxxxx أو إيميلك" required data-en-ph="Phone or email">
+          </div>
+          <div>
+            <label for="m" data-en="What do you need?">محتاج إيه؟</label>
+            <textarea id="m" name="message" placeholder="اكتب سطرين عن المشروع" required data-en-ph="A short description of the project"></textarea>
+          </div>
+          <p class="err" id="err" role="alert" data-en="Write your name and a line about what you need.">اكتب اسمك وسطر عن اللي محتاجه.</p>
+          <button class="btn gold" type="submit" data-en="Send the message">ابعت الرسالة</button>
+          <a id="mailto" hidden aria-hidden="true"></a>
+          <p class="hint" data-en="The button opens your mail app with the message ready. If you do not have one, send it on WhatsApp instead.">الزر بيفتح برنامج الإيميل عندك والرسالة جاهزة. لو مش عندك، ابعتها على واتساب.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-en="Abdo Essam · Tahta, Sohag">عبده عصام · طهطا، سوهاج</span>
+    <span><a href="#top" data-en="Back to top">لأعلى الصفحة</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var btn=document.getElementById('lang');
+  var nodes=[].slice.call(document.querySelectorAll('[data-en]'));
+  var fields=[].slice.call(document.querySelectorAll('[data-en-ph]'));
+  nodes.forEach(function(el){ el.setAttribute('data-ar', el.innerHTML); });
+  fields.forEach(function(el){ el.setAttribute('data-ar-ph', el.getAttribute('placeholder')||''); });
+
+  function setLang(lang){
+    var en = lang==='en';
+    root.lang = en?'en':'ar';
+    root.dir = en?'ltr':'rtl';
+    nodes.forEach(function(el){ el.innerHTML = en ? el.getAttribute('data-en') : el.getAttribute('data-ar'); });
+    fields.forEach(function(el){
+      var v = en ? el.getAttribute('data-en-ph') : el.getAttribute('data-ar-ph');
+      if(v) el.setAttribute('placeholder', v);
+    });
+    btn.textContent = en ? 'عربي' : 'EN';
+    document.title = en ? 'Abdo Essam — websites, apps and cashier systems' : 'عبده عصام — مواقع وتطبيقات وأنظمة كاشير';
+    try{ localStorage.setItem('lang', en?'en':'ar'); }catch(e){}
+  }
+  var saved='ar';
+  try{ saved = localStorage.getItem('lang') || 'ar'; }catch(e){}
+  if(/[?&]en(=|&|$)/.test(location.search)) saved='en';
+  if(saved==='en') setLang('en');
+  btn.addEventListener('click', function(){ setLang(root.lang==='en'?'ar':'en'); });
+
+  var form=document.getElementById('f'), err=document.getElementById('err');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n=document.getElementById('n').value.trim();
+    var c=document.getElementById('c').value.trim();
+    var m=document.getElementById('m').value.trim();
+    if(!n || !m){ err.classList.add('on'); return; }
+    err.classList.remove('on');
+    var en = root.lang==='en';
+    var subject = (en?'Message from the site — ':'رسالة من الموقع — ')+n;
+    var body = (en?'Name: ':'الاسم: ')+n+'\n'+(en?'Contact: ':'التواصل: ')+(c||'-')+'\n\n'+m;
+    var a=document.getElementById('mailto');
+    a.href='mailto:es12233566@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    a.click();
+  });
+})();
+</script>
+</body>
+</html>
