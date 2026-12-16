@@ -77,6 +77,22 @@ h1{font-size:clamp(1.78rem,5.9vw,2.95rem); line-height:1.3; margin:14px 0 0; let
   .hero .wrap{grid-template-columns:1.6fr .85fr; gap:48px; align-items:center}
 }
 
+/* 3D showcase */
+.stage{position:relative; margin-top:24px; border:1px solid var(--line); border-radius:16px; overflow:hidden;
+  background:radial-gradient(115% 85% at 50% 0%, #2a2114 0%, #16130e 48%, #0a0908 100%);
+  aspect-ratio:4/3; touch-action:pan-y; cursor:grab}
+.stage:active{cursor:grabbing}
+.stage canvas{position:absolute; inset:0; width:100%; height:100%; display:block; opacity:0; transition:opacity .6s ease}
+.stage.is-ready canvas{opacity:1}
+.stage .poster{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:1; transition:opacity .6s ease}
+.stage.is-ready .poster{opacity:0}
+.stage .drag{position:absolute; inset-inline-start:14px; bottom:14px; font-size:13px; color:var(--muted);
+  background:rgba(13,14,16,.72); border:1px solid var(--line); border-radius:999px; padding:5px 12px;
+  transition:opacity .4s; pointer-events:none}
+.stage.is-dragged .drag{opacity:0}
+.stage-note{margin-top:12px; font-size:13px; color:var(--muted)}
+@media(min-width:760px){ .stage{aspect-ratio:3/2} }
+
 /* sections */
 section{padding:56px 0}
 section + section{border-top:1px solid var(--line)}
@@ -190,6 +206,7 @@ html[lang="en"] h1{font-size:clamp(1.9rem,6vw,3.2rem); letter-spacing:-.6px; lin
       <a href="#about" data-en="About">عني</a>
       <a href="#services" data-en="Services">اللي بعمله</a>
       <a href="#work" data-en="Work">أعمالي</a>
+      <a href="#showcase" data-en="3D">3D</a>
       <a href="#contact" data-en="Contact">تواصل</a>
     </nav>
     <div class="tools">
@@ -360,9 +377,21 @@ html[lang="en"] h1{font-size:clamp(1.9rem,6vw,3.2rem); letter-spacing:-.6px; lin
     </div>
   </section>
 
+  <section id="showcase">
+    <div class="wrap">
+      <div class="shead"><span class="snum">04</span><h2 class="st" data-en="3D showcase">عرض 3D</h2></div>
+      <p class="slead" data-en="A real 3D model running inside the browser, not a video and not pictures. It turns on its own, and you can spin it with your finger or the mouse: drag it and let go.">موديل 3D حقيقي جوّه المتصفح، مش فيديو ولا صور. بيلف لوحده، وتقدر تلفّه بصبعك أو بالماوس: اسحبه وسيبه.</p>
+      <div class="stage" id="stage">
+        <img class="poster" src="showcase-poster.webp" alt="هودي أسود بحبال ذهبية، موديل 3D بيلف" width="1200" height="800">
+        <span class="drag" data-en="Drag to spin">اسحب تلفّه</span>
+      </div>
+      <p class="stage-note" data-en="A clothing item in 3D: a model with real fabric, lit like a studio, turning in the browser. Works the same for a bag, a shoe or any product.">قطعة هدوم بالـ 3D: موديل بقماش حقيقي وإضاءة استوديو، بيلف جوّه المتصفح. نفس الحاجة تنفع لشنطة أو جزمة أو أي منتج.</p>
+    </div>
+  </section>
+
   <section id="why">
     <div class="wrap">
-      <div class="shead"><span class="snum">04</span><h2 class="st" data-en="Why work with me">ليه تشتغل معايا</h2></div>
+      <div class="shead"><span class="snum">05</span><h2 class="st" data-en="Why work with me">ليه تشتغل معايا</h2></div>
       <p class="slead" data-en="No talk about years of experience. This is how the work actually goes.">مش هقولك سنين خبرة. دي طريقة الشغل نفسها.</p>
       <div class="why">
         <div>
@@ -387,7 +416,7 @@ html[lang="en"] h1{font-size:clamp(1.9rem,6vw,3.2rem); letter-spacing:-.6px; lin
 
   <section id="contact">
     <div class="wrap">
-      <div class="shead"><span class="snum">05</span><h2 class="st" data-en="Contact">تواصل</h2></div>
+      <div class="shead"><span class="snum">06</span><h2 class="st" data-en="Contact">تواصل</h2></div>
       <p class="slead" data-en="Tell me what you need and I will reply. WhatsApp is the fastest way to reach me.">قولي محتاج إيه وأنا برد عليك. الواتساب أسرع طريقة توصلني.</p>
       <div class="contact">
         <div class="ch">
@@ -482,6 +511,23 @@ html[lang="en"] h1{font-size:clamp(1.9rem,6vw,3.2rem); letter-spacing:-.6px; lin
     a.href='mailto:es12233566@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
     a.click();
   });
+})();
+</script>
+<script>
+(function(){
+  var stage=document.getElementById('stage');
+  if(!stage) return;
+  var started=false;
+  function start(){
+    if(started) return; started=true;
+    import('./showcase.js').then(function(m){ m.init(stage); }).catch(function(){ stage.classList.add('is-failed'); });
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      for(var i=0;i<es.length;i++){ if(es[i].isIntersecting){ io.disconnect(); start(); return; } }
+    },{rootMargin:'400px 0px'});
+    io.observe(stage);
+  } else { start(); }
 })();
 </script>
 </body>
